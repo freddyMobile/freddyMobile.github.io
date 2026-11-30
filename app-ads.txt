@@ -1,3 +1,2 @@
 # ŞİRBALA RUN — app-ads.txt
-# pub-XXXXXXXXXXXXXXXX hissəsini AdMob → Settings → Account information → Publisher ID ilə əvəz edin.
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-2904668946328135, DIRECT, f08c47fec0942fa0
